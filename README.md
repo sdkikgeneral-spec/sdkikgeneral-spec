@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am passionate about software development across various platforms.
 <!--
 **sdkikgeneral-spec/sdkikgeneral-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Skills
+- **Languages**: C, C++, C#, python, ruby, Swift, javascript
+- **Tools**: VisualStudio, VSCode, Unity, Xcode, Android Studio
